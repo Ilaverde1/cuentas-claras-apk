@@ -1,0 +1,15 @@
+{
+  "build": 72,
+  "version": "0.1.0",
+  "notas": "Agentes: T-020 hecha (publicada con el sí de Iván)",
+  "apks": {
+    "arm64-v8a": {
+      "archivo": "cuentas-claras-arm64-v8a.apk",
+      "sha256": "6b4e8a6f957999cb5a0f03e37fd0fd4dc34a4edb1445dadbb257c66493ff1abf"
+    },
+    "armeabi-v7a": {
+      "archivo": "cuentas-claras-armeabi-v7a.apk",
+      "sha256": "87e78660ec8c6554f873d9eed7a26b775166541ecbd15cba110d85950b1592fc"
+    }
+  }
+}
