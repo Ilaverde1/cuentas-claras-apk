@@ -1,0 +1,15 @@
+{
+  "build": 80,
+  "version": "0.1.0",
+  "notas": "T-040: Claude lee el libro y carga extractos por la Bandeja de Sheets (#2)",
+  "apks": {
+    "arm64-v8a": {
+      "archivo": "cuentas-claras-arm64-v8a.apk",
+      "sha256": "cf7372b98d7e2d9433c8c6a3ffa88a19a3ab7cdfbd3e54ffdc41a381e7893e76"
+    },
+    "armeabi-v7a": {
+      "archivo": "cuentas-claras-armeabi-v7a.apk",
+      "sha256": "777584271dc6cf5f28fb169a3b99090c790d04838b2cb5450888a1e5e3f46228"
+    }
+  }
+}
