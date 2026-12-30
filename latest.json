@@ -1,0 +1,15 @@
+{
+  "build": 93,
+  "version": "0.1.0",
+  "notas": "T-043 y T-042: cambio de cuenta de Google sin mezclar datos y página web fase 1 (#3)",
+  "apks": {
+    "arm64-v8a": {
+      "archivo": "cuentas-claras-arm64-v8a.apk",
+      "sha256": "7fbac00a8a1edbe2536538e35a5801075b3255f353aacd09264145ad7ac819f5"
+    },
+    "armeabi-v7a": {
+      "archivo": "cuentas-claras-armeabi-v7a.apk",
+      "sha256": "5d5fc3913c01212fdf9d7391ecee02f28327bf9e494359e459b9e2d78179986e"
+    }
+  }
+}
